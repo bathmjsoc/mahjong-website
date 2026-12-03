@@ -99,12 +99,12 @@ export function TournamentModal({
         onKeyDownCapture={(e) => e.key === "Enter" && e.preventDefault()}
       >
         <LabelledInput
-          autoFocus
+          autoFocus={true}
           defaultValue={tournament?.name}
           inputClassName="w-sm"
           name="tournamentName"
           onChange={() => setError(null)}
-          required
+          required={true}
           type="text"
         >
           Tournament Name
