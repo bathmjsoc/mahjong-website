@@ -12,7 +12,7 @@ import { IconButton } from "@/elements/IconButton";
 import { SearchCombobox } from "@/elements/SearchCombobox";
 import { useAttendance } from "@/hooks/attendance/useAttendance";
 import { useAttendanceMutations } from "@/hooks/attendance/useAttendanceMutations";
-import type { Player } from "@/lib/types";
+import type { Player, Table } from "@/lib/types";
 import { CreatePlayerModal } from "./CreatePlayerModal";
 import { DeletePlayerModal } from "./DeletePlayerModal";
 import { EditPlayerModal } from "./EditPlayerModal";
@@ -23,9 +23,10 @@ type ModalType = "create" | "edit" | "delete" | "reset" | null;
 
 type SidebarProps = {
   players: Player[];
+  tables: Table[];
 };
 
-export function Sidebar({ players }: SidebarProps) {
+export function Sidebar({ players, tables }: SidebarProps) {
   const { registeredPlayerIds } = useAttendance();
   const { registerPlayer } = useAttendanceMutations();
 
@@ -129,6 +130,7 @@ export function Sidebar({ players }: SidebarProps) {
       <ResetSessionModal
         isOpen={activeModal === "reset"}
         onClose={() => setActiveModal(null)}
+        tables={tables}
       />
     </>
   );

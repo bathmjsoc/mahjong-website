@@ -17,7 +17,7 @@ export default function TournamentPage() {
   return (
     <>
       <div className="flex min-h-dvh">
-        <Sidebar players={players} />
+        <Sidebar players={players} tables={tables} />
 
         <div className="flex w-full flex-col items-center overflow-hidden">
           <div className="py-10">
