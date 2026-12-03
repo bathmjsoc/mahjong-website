@@ -38,10 +38,10 @@ export function LoginForm() {
       >
         <LabelledInput
           autoComplete="email"
-          autoFocus
+          autoFocus={true}
           name="email"
           onChange={() => setError(null)}
-          required
+          required={true}
           type="email"
         >
           Email Address
@@ -51,7 +51,7 @@ export function LoginForm() {
           autoComplete="current-password"
           name="password"
           onChange={() => setError(null)}
-          required
+          required={true}
           type="password"
         >
           Password

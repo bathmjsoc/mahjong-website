@@ -48,10 +48,10 @@ export function RegisterModal({ isOpen, onClose }: RegisterModalProps) {
       <form action={handleSubmit} className="flex w-xs flex-col gap-3">
         <LabelledInput
           autoComplete="email"
-          autoFocus
+          autoFocus={true}
           name="email"
           onChange={() => setError(null)}
-          required
+          required={true}
           type="email"
         >
           Email Address
@@ -61,7 +61,7 @@ export function RegisterModal({ isOpen, onClose }: RegisterModalProps) {
           autoComplete="new-password"
           name="password"
           onChange={() => setError(null)}
-          required
+          required={true}
           type="password"
         >
           Password

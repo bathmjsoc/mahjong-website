@@ -53,10 +53,10 @@ export function CreatePlayerModal({
       <form action={handleSubmit} className="flex w-xs flex-col gap-3">
         <LabelledInput
           autoComplete="off"
-          autoFocus
+          autoFocus={true}
           name="playerName"
           onChange={() => setError(null)}
-          required
+          required={true}
           type="text"
         >
           Player Name

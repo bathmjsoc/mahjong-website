@@ -84,7 +84,7 @@ export function EditPlayerModal({
           <div className="flex flex-col gap-3">
             <LabelledInput
               autoComplete="off"
-              autoFocus
+              autoFocus={true}
               defaultValue={selectedPlayer.name}
               key={selectedPlayer.id}
               name="playerName"

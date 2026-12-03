@@ -20,13 +20,13 @@ export function Modal({ isOpen, onClose, title, children }: ModalProps) {
     <Dialog onClose={onClose} open={isOpen}>
       <DialogBackdrop
         className="fixed inset-0 bg-black/33 backdrop-blur-xs transition duration-300 data-closed:opacity-0"
-        transition
+        transition={true}
       />
 
       <div className="fixed inset-0 flex items-center justify-center">
         <DialogPanel
           className="bg-primary text-secondary rounded-xl p-4 transition duration-300 data-closed:scale-95 data-closed:opacity-0"
-          transition
+          transition={true}
         >
           <div className="mb-4 flex items-center justify-between">
             <DialogTitle className="text-lg font-bold">{title}</DialogTitle>

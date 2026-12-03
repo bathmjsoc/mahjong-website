@@ -60,7 +60,7 @@ export function RoundedListbox<T>({
           "transition duration-300 data-closed:scale-95 data-closed:opacity-0",
           optionsClassName,
         )}
-        transition
+        transition={true}
       >
         {options.length === 0 ? (
           <div className="p-1 text-center text-xs italic">{emptyMessage}</div>
