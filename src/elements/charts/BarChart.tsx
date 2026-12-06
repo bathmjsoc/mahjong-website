@@ -64,6 +64,11 @@ export function BarChart({ data, title }: BarChartProps) {
         hideOverlappingLabels: false,
       },
     },
+    yaxis: {
+      labels: {
+        maxWidth: 240,
+      },
+    },
   };
 
   return (
