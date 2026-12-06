@@ -4,3 +4,13 @@ search_enabled: true
 
 plugins:
   - jekyll-remote-theme
+
+callouts:
+  info:
+    color: blue
+  positive:
+    color: green
+  neutral:
+    color: yellow
+  negative:
+    color: red
